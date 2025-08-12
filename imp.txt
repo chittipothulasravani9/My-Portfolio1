@@ -1,0 +1,6 @@
+ML/AI part → for analysis, prediction, and automation.
+ Django part → for building a web platform to interact with the AI results
+ 
+            <p><strong>Hi, I'm CH. Sravani</strong>, a B.Tech graduate in Computer Science and Engineering (2025). I specialize in Full Stack Web Development and have hands-on experience in frontend and backend technologies including React.js, Node.js, Python, SQL and MicroSoft PowerBI.</p>
+            <p>I enjoy building user-friendly web applications, solving real-world problems using AI/ML, and constantly upgrading my skills. I have also worked on several academic and personal projects including Django CRUD operations, AI predictions about cybersecurity threats and e-governance performance with AI/ML + Django, implement E-Commerce web design and create a interactive report using MicroSoft PowerBI  .</p>
+       h
